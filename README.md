@@ -1,14 +1,29 @@
 # Aika-Emulator
-A server emulator of Aika.
-//English - To edit the files, you'll need Delphi Community Version (10.2 is the more updated since now).
-To run the server, you'll need MySql server (get it on the official site, download the MySQL Workbench, create a database called aika_db and import the file .sql into this). Run the WebServer. Run the AuthServer and finally, run the GameServer. 
-Download the client, and change the file SL.bin in the root of client by the updated here (SL Folder), open direct by client.
-https://drive.google.com/open?id=1sdjFUKp5v56dQJe6P9lA8lJkU7RMQzDs <-- link of client, updated in Google Drive.
 
-//Português - Para editar os arquivos, você vai precisar do Delphi Community Edition (10.2 é a versão mais atualizada até agora).
-Para rodar o servidor, você vai precisar do MySql Server (pegue isso no site oficial, baixe o MySQL Workbench, crie um database chamado aika_db e importe o arquivo .sql para o mesmo). Abra o WebServer. Abra o AuthServer e finalmente, abra o GameServer.
-Baixe o client, e mude o arquivo SL.bin, para a raiz do client por o upado aqui (SL Folder), abra direto pelo client.
-https://drive.google.com/open?id=1sdjFUKp5v56dQJe6P9lA8lJkU7RMQzDs <-- link do client, upado no Google Drive.
+A server emulator for the MMORPG **Aika Online**, written in Delphi.
+
+## Layout
+
+- `AuthServer/` - authentication server (`AuthServer.dpr`)
+- `WebServer/` - web server (`WebServer.dpr`) and `WebServer/sql/aika_db.sql`
+- `Config.ini`, `WebServer/Config.ini` - configuration files
+- `LICENSE` - GNU General Public License v3.0
+
+## Requirements
+
+- Delphi Community Edition (10.2 or newer) to edit and build the sources
+- MySQL Server and MySQL Workbench
+
+## Setup
+
+1. Create a database named `aika_db` and import `WebServer/sql/aika_db.sql`.
+2. Start `WebServer`.
+3. Start `AuthServer`.
+4. Download the Aika client and update its `SL.bin`. The original author shared
+   a client link on Google Drive; that link is not maintained here.
+
+The original README also mentions a `GameServer`; that project is not included
+in this copy.
 
 ## Published copy
 
@@ -16,3 +31,7 @@ https://drive.google.com/open?id=1sdjFUKp5v56dQJe6P9lA8lJkU7RMQzDs <-- link do c
   with `CHANGE_ME`.
 - The original `WebServer/themu.pem` private key was deliberately excluded.
 - See [NOTICE.md](NOTICE.md) for provenance.
+
+## License
+
+GNU General Public License v3.0 - see [LICENSE](LICENSE).
